@@ -1,0 +1,6 @@
+streamlit>=1.50.0
+transformers>=4.44.0
+torch
+sentencepiece
+pandas
+pypdf

@@ -1,0 +1,6 @@
+datasets
+accelerate
+evaluate
+rouge_score
+sacrebleu
+huggingface_hub
